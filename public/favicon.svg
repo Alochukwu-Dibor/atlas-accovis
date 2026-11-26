@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Atlas">
+  <defs>
+    <radialGradient id="glow" cx="72%" cy="22%" r="78%">
+      <stop offset="0" stop-color="#ffe49a"/>
+      <stop offset="0.35" stop-color="#d5a61d"/>
+      <stop offset="1" stop-color="#ed4f37"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#111936"/>
+  <circle cx="32" cy="32" r="23" fill="url(#glow)"/>
+  <path d="M32 17 44.8 47h-7.4l-2.3-6.2h-6.5L31 35h2l-3.5-9.5L21.8 47h-7.2l12.9-30H32Z" fill="#fff"/>
+</svg>
